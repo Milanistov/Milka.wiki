@@ -1,1 +1,2 @@
 https://www.google.com/url?sa=i&url=https%3A%2F%2Flenta.com%2Fproduct%2Fshokolad-milka-molochnyjj-rossiya-85g-567400%2F&psig=AOvVaw36I5gZEXBUFS32ifGML0ld&ust=1710409776202000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCIDVzrj78IQDFQAAAAAdAAAAABAE
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Flenta.com%2Fproduct%2Fshokolad-milka-molochnyjj-rossiya-85g-567400%2F&psig=AOvVaw36I5gZEXBUFS32ifGML0ld&ust=1710409776202000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCIDVzrj78IQDFQAAAAAdAAAAABAE)
